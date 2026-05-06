@@ -1,0 +1,13 @@
+scenario,p_hist,p_fut,delta_roll,delta_marg,M_hat,quenched,system
+ssp126,0.0901,0.3309,0.2408,0.04,6.019,True,AMOC
+ssp245,0.0901,0.3673,0.2772,0.07,3.96,True,AMOC
+ssp585,0.0901,0.3882,0.2981,0.11,2.71,True,AMOC
+ssp126,0.1421,0.1972,0.0551,0.0899,0.613,False,Amazon precip.
+ssp245,0.1421,0.2603,0.1182,0.1622,0.729,False,Amazon precip.
+ssp585,0.1421,0.4539,0.3118,0.3683,0.847,False,Amazon precip.
+ssp126,0.388,0.5355,0.1475,0.2436,0.605,False,Dry-spell dur.
+ssp245,0.388,0.5674,0.1794,0.3025,0.593,False,Dry-spell dur.
+ssp585,0.388,0.657,0.269,0.4215,0.638,False,Dry-spell dur.
+ssp126,0.1625,1.0,0.8375,0.8986,0.932,False,Greenland SMB
+ssp245,0.1625,1.0,0.8375,0.9,0.931,False,Greenland SMB
+ssp585,0.1625,1.0,0.8375,0.9,0.931,False,Greenland SMB

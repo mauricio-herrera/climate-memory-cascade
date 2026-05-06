@@ -1,0 +1,11 @@
+model,variable,scenario,H_dfa,H_rs,beta_spec,R2_spec,alpha_est,lrd
+ACCESS-CM2,AMOC (Sv),historical,0.5316,0.6123,0.0514,0.0012,0.9369,True
+CESM2,AMOC (Sv),historical,0.7651,0.7891,0.3167,0.053,0.4698,True
+CESM2-WACCM,AMOC (Sv),historical,0.6741,0.7859,0.254,0.0349,0.6518,True
+CanESM5,AMOC (Sv),historical,0.418,0.585,0.044,0.0013,0.99,False
+CanESM5-CanOE,AMOC (Sv),historical,0.3792,0.6003,0.2678,0.032,0.99,False
+INM-CM4-8,AMOC (Sv),historical,0.3029,0.5376,-0.414,0.0806,0.99,False
+INM-CM5-0,AMOC (Sv),historical,0.4748,0.5837,0.0726,0.0033,0.99,False
+MIROC6,AMOC (Sv),historical,0.6109,0.6747,1.1479,0.3562,0.7783,True
+MPI-ESM1-2-HR,AMOC (Sv),historical,1.0567,0.9646,0.8342,0.3013,0.01,True
+MPI-ESM1-2-LR,AMOC (Sv),historical,0.7951,0.7986,0.4663,0.0977,0.4098,True
